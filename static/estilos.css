@@ -721,13 +721,43 @@ footer span {
 
 
 @media (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+    }
     .encabezado {
         flex-direction: column;
         justify-content: center;
         text-align: center;
     }
+    .marca {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .marca img {
+        width: 58px;
+        height: 58px;
+    }
     .marca h1 {
         font-size: clamp(20px, 6vw, 27px);
+    }
+    nav.menu-paginas {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overscroll-behavior-inline: contain;
+        scrollbar-width: none;
+        padding-inline: 10px;
+    }
+    nav.menu-paginas::-webkit-scrollbar {
+        display: none;
+    }
+    nav.menu-paginas a {
+        flex: 0 0 auto;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 12px;
+        white-space: nowrap;
     }
     .portada {
         grid-template-columns: minmax(0, 1fr);
@@ -739,6 +769,7 @@ footer span {
     }
     .texto-portada p {
         font-size: 16px;
+        text-align: left;
     }
     .imagen-portada {
         min-height: 180px;
