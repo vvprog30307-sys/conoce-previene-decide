@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efectos y riesgos | Conoce, Previene y Decide</title>
+    <meta name="description" content="Conoce los efectos y riesgos del consumo de drogas para cuidar tu salud y tu futuro.">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+
+<body>
+{% include "_menu.html" %}
+
+<section class="efectos" id="efectos">
+
+    <div class="efectos-encabezado">
+        <span class="etiqueta-riesgos">INFORMACIÓN Y PREVENCIÓN</span>
+
+        <h1>Efectos y riesgos del consumo</h1>
+
+        <p>
+            El consumo de alcohol, tabaco y otras sustancias puede
+            afectar diferentes aspectos de la vida. Sus consecuencias
+            dependen de la sustancia, la frecuencia de consumo y las
+            características de cada persona.
+        </p>
+
+        <img
+            src="{{ url_for('static', filename='imagen/efectos.png') }}"
+            alt="Información sobre los efectos y riesgos">
+    </div>
+
+    <h2 class="subtitulo-riesgos">Principales consecuencias</h2>
+
+    <div class="lista-riesgos">
+
+        <article class="tarjeta-riesgo">
+            <h3>Salud física</h3>
+            <p>
+                Algunas sustancias pueden afectar el corazón,
+                los pulmones, el hígado y el sistema nervioso.
+                También pueden alterar el sueño, la coordinación
+                y el funcionamiento del organismo.
+            </p>
+        </article>
+
+        <article class="tarjeta-riesgo">
+            <h3>Salud emocional</h3>
+            <p>
+                El consumo puede alterar el estado de ánimo,
+                la memoria, la concentración y la capacidad
+                de tomar decisiones. En algunas personas puede
+                empeorar problemas emocionales existentes.
+            </p>
+        </article>
+
+        <article class="tarjeta-riesgo">
+            <h3>Familia y relaciones</h3>
+            <p>
+                Las dificultades relacionadas con el consumo
+                pueden provocar discusiones, pérdida de confianza
+                y problemas de convivencia con familiares
+                y amistades.
+            </p>
+        </article>
+
+        <article class="tarjeta-riesgo">
+            <h3>Escuela y vida cotidiana</h3>
+            <p>
+                Puede dificultar el aprendizaje, reducir el
+                rendimiento escolar y afectar el cumplimiento
+                de responsabilidades, actividades y metas personales.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="mensaje-riesgos">
+        <h2>La prevención hace la diferencia</h2>
+        <p>
+            Informarte, reconocer los riesgos y buscar orientación
+            confiable te ayuda a tomar decisiones responsables.
+            Si necesitas apoyo o alguien cercano lo necesita, acude
+            a una persona de confianza o a un profesional de la salud.
+        </p>
+
+    <a href="/" class="boton-regresar">Regresar</a>
+    </div>
+
+</section>
+
+</body>
+</html>

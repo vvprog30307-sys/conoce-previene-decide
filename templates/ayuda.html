@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda y apoyo | Conoce, Previene y Decide</title>
+    <meta name="description" content="Encuentra ayuda y orientación para prevenir o dejar el consumo de drogas.">
+    <meta name="robots" content="index, follow">
+     <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+{% include "_menu.html" %}
+    <section class="seccion ayuda" id="ayuda">
+
+    <img
+        class="imagen-seccion"
+        src="{{ url_for('static', filename='imagen/contactos.png') }}"
+        alt="Contactos">
+
+
+    <h2>
+        ¿Dónde pedir ayuda?
+    </h2>
+
+
+    <p>
+
+        Si tú o alguien que conoces tiene problemas relacionados
+        con el consumo de sustancias, puedes buscar orientación
+        y apoyo.
+
+    </p>
+
+
+
+    <div class="contactos">
+
+        <div class="contacto">
+
+            <div class="icono-contacto">
+                📞
+            </div>
+
+            <h3>
+                Línea de la Vida
+            </h3>
+
+            <p>
+
+                Orientación y apoyo relacionado con salud mental
+                y consumo de sustancias.
+
+            </p>
+
+            <a href="tel:8009112000">
+                800 911 2000
+            </a>
+
+        </div>
+        <div class="contacto">
+
+            <div class="icono-contacto">
+                🚨
+            </div>
+
+            <h3>
+                Emergencias
+            </h3>
+
+            <p>
+
+                Si existe una emergencia inmediata, solicita
+                ayuda de emergencia.
+
+            </p>
+
+            <a href="tel:911">
+                911
+            </a>
+
+        </div>
+
+        <div class="contacto">
+
+            <div class="icono-contacto">
+                💀
+            </div>
+
+            <h3>
+                Tratamiento ambulatorio
+            </h3>
+
+            <p>
+
+                Si tú o alguien que conoces está pasando
+                por problemas relacionados con el consumo
+                de sustancias, puede buscar apoyo profesional.
+
+            </p>
+
+            <a href="tel:(3493)41-519">
+                (3493)41-519
+            </a>
+
+        </div>
+
+    </div>
+    <a href="/" class="boton-regresar">Regresar</a>
+</section>
+</body>
+</html>

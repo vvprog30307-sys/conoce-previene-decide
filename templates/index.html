@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<meta name="google-site-verification" content="KHIPxeCUPC40wVoqUAm5Ly4Ojm79g4Qd7Y7r3LQyg0Q" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conoce, Previene y Decide</title>
+    <meta name="description" content="Conoce, previene y decide: información y ayuda para prevenir el consumo de drogas y proteger tu salud.">
+    <meta name="author" content="Conoce, Previene y Decide">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+
+          <style>
+        .contador {
+            width: min(100px, calc(100% - 32px));
+            margin: 20px auto;
+            padding: 10px;
+            text-align: center;
+            background-color: #edf4f8;
+            border-radius: 5px;
+            box-shadow: 0 2px 8px rgba(176, 27, 27, 0.2);
+        }
+
+        .contador h2 {
+            margin-bottom: 6px;
+        }
+
+        #visitas {
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+{% include "_menu.html" %}
+  <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Consultar el programa en Flask
+        fetch("/contador")
+            .then(response => response.json())
+            .then(data => {
+
+                // Muestra el número de visitas.
+                document.getElementById("visitas").textContent =
+                    data.visitas;
+
+            })
+            .catch(error => {
+
+                console.error(
+                    "Error al obtener el contador:",
+                    error
+                );
+
+            });
+            
+
+    </script>
+
+<header>
+    </div>
+    <div class="encabezado">
+
+        <div class="marca">
+
+            <img src="{{ url_for('static', filename='imagen/logo.jpeg')}}"     
+            alt="Logo">
+
+           <div>
+
+                <h1>Conoce, Previene y Decide</h1>
+
+                <p>
+                    Tu futuro está en tus decisiones
+                </p>
+
+            </div>
+ <div>
+                      <!-- Este es un botón para saludar -->
+    <button class="boton-saluda" type="button" onclick="saludar()">Saluda</button>
+
+    <script>
+        function saludar() {
+            alert("¡Hola! Bienvenido a mi página web.");
+        }
+    </script>
+
+   <br> <br> <br>
+
+        </div>
+        <br>
+    <nav>
+        <h2>Las drogas no valen la pena; tu salud sí.</h2>
+
+    </nav>
+
+</header>
+<main>
+<section class="portada" id="inicio">
+
+    <div class="texto-portada">
+
+        <h2>
+
+            Las drogas
+            <br>
+
+            <span>
+                no son la solución
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            Infórmate, conoce los riesgos
+            <br>
+
+            y toma decisiones que cuiden
+            <br>
+
+            tu salud y tu futuro.
+
+        </p>
+
+
+        <a href="#que-son" class="boton">
+
+            Saber más →
+
+        </a>
+
+    </div>
+
+
+
+    <div class="imagen-portada">
+
+        <img
+            src="{{ url_for('static', filename='imagen/cabeza.jpeg') }}"
+            alt="Prevención de drogas">
+
+    </div>
+
+</section>
+
+<section class="tarjetas">
+
+
+    <!-- ¿QUÉ SON? -->
+
+    <a href="#que-son" class="tarjeta azul">
+
+        <img
+            src="{{ url_for('static', filename='imagen/que-son.png') }}"
+            alt="¿Qué son las drogas?">
+    </a>
+
+    <!-- TIPOS -->
+    <a href="tipos.html" class="tarjeta morado">
+    
+        <img
+            href="tipos.html"
+            src="{{ url_for('static', filename='imagen/tipos.png') }}"
+             alt="Tipos de drogas">
+
+    </a>
+    <a href="efectos.html" class="tarjeta rosa">
+
+        <img
+
+            src="{{ url_for('static', filename='imagen/efectos.png') }}"
+            alt="Efectos y riesgos">
+
+
+    </a>
+<br>
+    <a href="prevencion.html" class="tarjeta verde">
+
+        <img
+            src="{{ url_for('static', filename='imagen/prevencion.png') }}"
+            alt="Prevención">
+
+    </a>
+
+
+
+    
+
+    <a href="mitos.html" class="tarjeta amarillo">
+
+        <img
+            src="{{ url_for('static', filename='imagen/mitos.png') }}"
+            alt="Mitos y realidades">
+
+ 
+
+    </a>
+
+
+
+    <!-- AYUDA -->
+
+    <a href="ayuda.html" class="tarjeta azul2">
+
+        <img
+            src="{{ url_for('static', filename='imagen/contactos.png') }}"
+            alt="Dónde pedir ayuda">
+
+
+    </a>
+
+</section>
+
+
+<section class="informacion" id="que-son">
+
+
+    <div class="texto-info">
+
+        <h2>
+            ¿Qué son las drogas?
+        </h2>
+
+
+        <p>
+            Las drogas pueden modificar temporalmente el estado de ánimo, la concentración, la memoria,
+            la coordinación, el nivel de energía y la percepción de la realidad. Algunas producen sensaciones de 
+            relajación o bienestar, mientras que otras aumentan la actividad del organismo, provocan cambios en 
+            la percepción o disminuyen la capacidad de reaccionar ante determinados estímulos. 
+            Sin embargo, los efectos no siempre son agradables y pueden incluir ansiedad, confusión, mareos, 
+            pérdida de conciencia y otras complicaciones.
+            No todas las drogas tienen el mismo propósito ni representan los mismos riesgos. Algunas sustancias 
+            se utilizan en la medicina para prevenir, controlar o tratar enfermedades, aliviar el dolor y ayudar 
+            a los pacientes a recuperarse. Cuando los medicamentos se emplean de acuerdo con las indicaciones de 
+            un profesional de la salud, pueden proporcionar beneficios importantes. No obstante, su uso sin 
+            supervisión médica, en cantidades mayores a las indicadas o con fines distintos a los recomendados 
+            puede provocar efectos perjudiciales y generar dependencia.
+        </p>
+
+        <p>
+            Las sustancias pueden ingresar al organismo de distintas maneras,
+            por ejemplo, al ingerirse, inhalarse o fumarse. La forma de consumo,
+            la cantidad, la frecuencia, la edad y el estado de salud influyen en
+            sus efectos; por eso, la reacción puede variar de una persona a otra.
+            Mezclar sustancias  también puede aumentar los riesgos y causar
+            consecuencias imprevisibles.
+        </p>
+
+        <p>
+            El consumo repetido de algunas drogas puede afectar el bienestar
+            físico y emocional, las relaciones, los estudios y las actividades
+            cotidianas. También puede producir tolerancia o dependencia, por lo
+            que dejar de consumir puede resultar difícil sin apoyo. Si te
+            preocupa tu consumo o el de alguien cercano, hablar con una persona
+            de confianza y buscar orientación profesional puede ser un primer paso.
+        </p>
+
+        <div class="frase">
+
+            Tu salud también
+            <br>
+
+            es un proyecto de vida
+
+        </div>
+
+    </div>
+    <div class="video-info">
+
+        <h2>
+            Videos  informativo
+        </h2>
+
+   <video width="400" height="250" controls>
+    <source src="{{ url_for('static', filename='video/video1.mp4') }}" type="video/mp4">
+    </video>
+     <video width="400" height="250" controls>
+    <source src="{{ url_for('static', filename='video/video2.mp4') }}" type="video/mp4">
+    </video> 
+      <video width="400" height="250" controls>
+    <source src="{{ url_for('static', filename='video/Video3.mp4') }}" type="video/mp4">
+    </video> 
+
+</div>
+</section>
+</main>
+
+<footer>
+
+
+    <div class="footer-marca">
+ 
+        <img
+            src="{{ url_for('static', filename='imagen/logo.jpeg') }}"
+            alt="Logo">
+
+        <div>
+
+            <strong>
+                Conoce, Previene y Decide
+            </strong>
+
+            <small>
+                Tu futuro está en tus decisiones
+            </small>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="redes">
+
+        <span>◎</span>
+        <span>♪</span>
+        <span>f</span>
+
+    </div>
+    <div class="footer-text">
+
+        Porque la mejor decisión
+        <br>
+
+        siempre será cuidarte. ♥️
+    </div>
+    </div>
+</footer>
+    <div class="contador">
+        <h2>Visitas</h2>
+        <div id="visitas">
+            {{ total_visitas }}
+        </div>
+</body>
+</html>

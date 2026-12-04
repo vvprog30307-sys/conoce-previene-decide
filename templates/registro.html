@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+
+    <title>Registro | Conoce, Previene y Decide</title>
+    <meta name="description" content="Registra tu participación en Conoce, Previene y Decide.">
+    <meta name="robots" content="index, follow">
+</head>
+{% include "_menu.html" %}
+<body>
+    <h1>Registro de alumnos</h1>
+<form action="/registrar" method="POST">
+<label>Numero de control:</label>
+<input type="text" name="Id" required>
+<br><br>
+<label>Nombre:</label>
+<input type="text" name="nombre" required>
+<br><br>
+<label>Edad:</label>
+<input type="number" name="edad" required>
+<br><br>
+<label>Correo:</label>
+<input type="email" name="correo" required>
+<br><br>
+<label>Grupo:</label>
+<input type="text" name="grupo" required>
+<br><br>
+<button type="submit">Registrar alumno</button>
+</form>
+
+
+
+<header>
+    </div>
+    <div class="encabezado">
+
+        <div class="marca">
+
+            <img src="{{ url_for('static', filename='imagen/logo.jpeg')}}"     
+            alt="Logo">
+
+           <div>
+
+                <h1>Conoce, Previene y Decide</h1>
+
+                <p>
+                    Tu futuro está en tus decisiones
+                </p>
+
+            </div>
+ 
+</footer>
+</body>
+</html>

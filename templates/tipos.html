@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tipos de drogas | Conoce, Previene y Decide</title>
+    <meta name="description" content="Conoce los tipos de drogas, sus características y riesgos para tomar decisiones informadas.">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+
+<body>
+
+{% include "_menu.html" %}
+
+<section class="seccion" id="tipos">
+
+    <img
+        class="imagen-seccion"
+        src="{{ url_for('static', filename='imagen/tipos.png') }}"
+        alt="Tipos de drogas">
+
+    <h2>Los 3 tipos principales de drogas</h2>
+
+    <div class="contenido">
+
+        
+        <div class="tipo">
+
+            <img
+                src="{{ url_for('static', filename='imagen/Depresoras.jpeg') }}"
+                alt="Drogas depresoras">
+
+            <h3>1. Drogas depresoras</h3>
+
+            <p>
+                Son sustancias que disminuyen la actividad del
+                sistema nervioso central. Pueden provocar relajación,
+                sueño, pérdida de coordinación y reflejos más lentos.
+                En cantidades elevadas pueden causar problemas
+                respiratorios y pérdida de conciencia.
+            </p>
+
+            <h4>¿Cuáles son?</h4>
+
+            <ul>
+                <li>Alcohol.</li>
+                <li>Benzodiacepinas, como el diazepam.</li>
+                <li>Barbitúricos.</li>
+                <li>Opioides, como la morfina y la heroína.</li>
+            </ul>
+
+        </div>
+
+    
+        <div class="tipo">
+
+            <img
+                src="{{ url_for('static', filename='imagen/estimulantes.jpeg') }}"
+                alt="Drogas estimulantes">
+
+            <h3>2. Drogas estimulantes</h3>
+
+            <p>
+                Son sustancias que aumentan la actividad del
+                sistema nervioso central. Pueden incrementar
+                temporalmente el estado de alerta y la energía,
+                pero también provocar ansiedad, insomnio,
+                aceleración del corazón y dependencia.
+            </p>
+
+            <h4>¿Cuáles son?</h4>
+
+            <ul>
+                <li>Cocaína.</li>
+                <li>Anfetaminas y metanfetaminas.</li>
+                <li>Nicotina del tabaco.</li>
+                <li>Cafeína, presente en el café y algunas bebidas.</li>
+            </ul>
+
+        </div>
+
+        
+        <div class="tipo">
+
+            <img
+                src="{{ url_for('static', filename='imagen/alucinogenas.jpeg') }}"
+                alt="Drogas alucinógenas">
+
+            <h3>3. Drogas alucinógenas</h3>
+
+            <p>
+                Son sustancias que pueden modificar la percepción,
+                los pensamientos, las emociones y la manera de
+                interpretar lo que sucede alrededor. Pueden producir
+                alteraciones visuales, confusión, miedo y ansiedad.
+            </p>
+
+            <h4>¿Cuáles son?</h4>
+
+            <ul>
+                <li>LSD.</li>
+                <li>Psilocibina, presente en ciertos hongos.</li>
+                <li>Mescalina, presente en algunos cactus.</li>
+                <li>DMT.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <p>
+        <strong>Importante:</strong>
+        Las sustancias pueden tener efectos diferentes según la
+        cantidad, la persona y la forma de consumo. Algunas drogas
+        pueden pertenecer a más de una categoría porque sus efectos
+        se superponen.
+    </p>
+
+    <a href="/" class="boton-regresar">Regresar</a>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevención | Conoce, Previene y Decide</title>
+    <meta name="description" content="Consejos prácticos y estrategias de prevención para proteger tu salud y tomar mejores decisiones.">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+{% include "_menu.html" %}
+<header class="encabezado">
+    <nav>
+        <a href="#informacion">Conoce</a>
+        <a href="#consejos">Consejos</a>
+        <a href="#ayuda">Apoyo</a>
+    </nav>
+</header>
+<main>
+    <section class="hero" id="inicio">
+        <div class="hero-texto">
+            <span class="etiqueta">TU BIENESTAR IMPORTA</span>
+
+            <h1>Prevenir también es <span>cuidarte.</span></h1>
+
+            <p>
+                Infórmate, toma decisiones responsables y construye
+                un futuro lleno de oportunidades.
+            </p>
+
+            <a href="#informacion" class="boton">
+                Descubrir más <span>→</span>
+            </a>
+        </div>
+
+        <div class="hero-imagen">
+            <img
+                src="{{ url_for('static', filename='imagen/prevencion.png') }}"
+                alt="Ilustración sobre la prevención">
+        </div>
+    </section>
+
+    <section class="seccion" id="informacion">
+        <div class="titulo-seccion">
+            <span class="etiqueta">INFORMACIÓN IMPORTANTE</span>
+            <h2>Conocer es el primer paso</h2>
+            <p>
+                La prevención comienza con información confiable
+                y decisiones que protegen tu salud.
+            </p>
+        </div>
+
+        <div class="tarjetas">
+
+            <article class="tarjeta">
+                <div class="icono azul">🧠</div>
+                <h3>Infórmate</h3>
+                <p>
+                    Conoce los riesgos del alcohol, el tabaco
+                    y otras sustancias.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono verde">💬</div>
+                <h3>Pon límites</h3>
+                <p>
+                    Puedes decir que no sin sentirte obligado
+                    a encajar con los demás.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono azul">💙</div>
+                <h3>Cuida tus emociones</h3>
+                <p>
+                    Expresa lo que sientes y busca actividades
+                    saludables que disfrutes.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono verde">🫂</div>
+                <h3>Busca apoyo</h3>
+                <p>
+                    Acércate a personas de confianza que
+                    respeten y escuchen tus decisiones.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="franja">
+        <div>
+            <span class="etiqueta">RECUERDA</span>
+            <h2>No tienes que hacer algo solo por presión.</h2>
+            <p>Tu decisión merece respeto.</p>
+        </div>
+        <a href="#consejos" class="boton boton-claro">
+            Ver consejos →
+        </a>
+    </section>
+
+    <section class="seccion" id="consejos">
+        <div class="titulo-seccion">
+            <span class="etiqueta">PEQUEÑAS ACCIONES</span>
+            <h2>5 formas de cuidarte</h2>
+            <p>Toca cada consejo para conocer más.</p>
+        </div>
+
+        <div class="lista-consejos">
+
+            <details>
+                <summary>01. Disfruta actividades saludables</summary>
+                <p>Dedica tiempo a la música, el arte, el deporte o cualquier pasatiempo que te haga sentir bien.</p>
+            </details>
+
+            <details>
+                <summary>02. Aprende a decir no</summary>
+                <p>Establece límites y aléjate de situaciones en las que te sientas presionado.</p>
+            </details>
+
+            <details>
+                <summary>03. No aceptes sustancias desconocidas</summary>
+                <p>No consumas sustancias desconocidas ni medicamentos que no hayan sido indicados para ti por un profesional de salud.</p>
+            </details>
+
+            <details>
+                <summary>04. Habla con alguien de confianza</summary>
+                <p>Comparte tus dudas con tu familia, orientación escolar o personal de salud.</p>
+            </details>
+
+            <details>
+                <summary>05. Aléjate de la presión</summary>
+                <p>Si alguien insiste en que consumas alguna sustancia, retírate y pide apoyo.</p>
+            </details>
+
+        </div>
+    </section>
+
+    <section class="seccion alerta" id="ayuda">
+        <div class="alerta-icono"></div>
+
+        <div>
+            <span class="etiqueta">ACOMPAÑAR SIN JUZGAR</span>
+            <h2>¿Alguien necesita ayuda?</h2>
+            <p>
+                Los cambios persistentes en el ánimo, la convivencia
+                o el rendimiento escolar pueden indicar que alguien
+                está pasando por dificultades. No confirman por sí
+                solos el consumo de sustancias.
+            </p>
+            <p>
+                Escucha con respeto, evita las acusaciones y anima
+                a esa persona a buscar orientación profesional.
+            </p>
+            <a href="ayuda.html" class="boton">¿Dónde pedir ayuda? →</a>
+        </div>
+    </section>
+
+    <section class="ayuda" id="recuerda">
+        <a href="/" class="boton-regresar">Regresar</a>
+        
+    </section>
+
+</main>
+
+<footer>
+    <p>Conoce, previene y decide.</p>
+    <span>Tu salud y tu futuro importan.</span>
+</footer>
+
+</body>
+</html>
