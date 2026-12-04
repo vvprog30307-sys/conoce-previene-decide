@@ -825,4 +825,45 @@ footer span {
     .footer-text {
         text-align: left;
     }
+    .registro {
+        max-width: 680px;
+        margin: 40px auto;
+    }
+    .formulario {
+        display: grid;
+        gap: 4px;
+    }
+    .formulario input {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 12px;
+        border: 1px solid #8a979f;
+        border-radius: 6px;
+        font: inherit;
+    }
+    .formulario button {
+        min-height: 44px;
+        margin-top: 8px;
+        border: 0;
+        border-radius: 6px;
+        background: #397c8b;
+        color: white;
+        font: inherit;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .mensaje {
+        margin-bottom: 20px;
+        padding: 12px;
+        border-radius: 6px;
+        text-align: center;
+    }
+    .mensaje.exito {
+        background: #dff1e7;
+        color: #24633c;
+    }
+    .mensaje.error {
+        background: #f7dddd;
+        color: #8a2f2f;
+    }
 }

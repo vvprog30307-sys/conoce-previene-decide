@@ -10,27 +10,32 @@
     <meta name="description" content="Registra tu participación en Conoce, Previene y Decide.">
     <meta name="robots" content="index, follow">
 </head>
-{% include "_menu.html" %}
 <body>
+{% include "_menu.html" %}
+<main class="seccion registro">
     <h1>Registro de alumnos</h1>
-<form action="/registrar" method="POST">
+{% if mensaje %}
+<p class="mensaje {{ tipo_mensaje }}" role="status">{{ mensaje }}</p>
+{% endif %}
+<form action="{{ url_for('registrar_alumno') }}" method="POST" class="formulario">
 <label>Numero de control:</label>
-<input type="text" name="Id" required>
+<input type="text" name="Id" required autocomplete="off">
 <br><br>
 <label>Nombre:</label>
-<input type="text" name="nombre" required>
+<input type="text" name="nombre" required autocomplete="name">
 <br><br>
 <label>Edad:</label>
-<input type="number" name="edad" required>
+<input type="number" name="edad" required min="1" max="120">
 <br><br>
 <label>Correo:</label>
-<input type="email" name="correo" required>
+<input type="email" name="correo" required autocomplete="email">
 <br><br>
 <label>Grupo:</label>
-<input type="text" name="grupo" required>
+<input type="text" name="grupo" required autocomplete="off">
 <br><br>
 <button type="submit">Registrar alumno</button>
 </form>
+</main>
 
 
 

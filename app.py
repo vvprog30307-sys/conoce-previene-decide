@@ -78,6 +78,68 @@ def inicio5():
 @app.route("/registro.html")
 def inicio6():
     return render_template("registro.html")
+
+
+@app.route("/registrar", methods=["POST"])
+def registrar_alumno():
+    numero_control = request.form.get("Id", "").strip()
+    nombre = request.form.get("nombre", "").strip()
+    edad = request.form.get("edad", "").strip()
+    correo = request.form.get("correo", "").strip()
+    grupo = request.form.get("grupo", "").strip()
+
+    try:
+        edad_numero = int(edad)
+        if edad_numero < 1 or edad_numero > 120:
+            raise ValueError
+    except ValueError:
+        return render_template(
+            "registro.html",
+            mensaje="Ingresa una edad válida.",
+            tipo_mensaje="error"
+        ), 400
+
+    if not all([numero_control, nombre, correo, grupo]):
+        return render_template(
+            "registro.html",
+            mensaje="Completa todos los campos.",
+            tipo_mensaje="error"
+        ), 400
+
+    if os.path.exists(ARCHIVO_EXCEL):
+        libro = load_workbook(ARCHIVO_EXCEL)
+    else:
+        libro = Workbook()
+        libro.active.title = "Visitas"
+
+    if "Alumnos" in libro.sheetnames:
+        hoja = libro["Alumnos"]
+    else:
+        hoja = libro.create_sheet("Alumnos")
+        hoja.append([
+            "Número de control",
+            "Nombre",
+            "Edad",
+            "Correo",
+            "Grupo",
+            "Fecha"
+        ])
+
+    hoja.append([
+        numero_control,
+        nombre,
+        edad_numero,
+        correo,
+        grupo,
+        datetime.now().strftime("%d/%m/%Y %H:%M:%S")
+    ])
+    libro.save(ARCHIVO_EXCEL)
+
+    return render_template(
+        "registro.html",
+        mensaje="Alumno registrado correctamente.",
+        tipo_mensaje="exito"
+    )
 @app.route("/contador")
 def contador():
     # Obtiene el total.
